@@ -2,7 +2,8 @@
 Data Cleaning / Data Transformation/ Data Exploration and Analysis 
 # Data Cleaning    
 
-**Handling Missing Values and Outliers:**
+*Handling Missing Values and Outliers:**
+
 ➢ Impute mean for the following columns, and round off to the nearest integer if required: WarehouseToHome, HourSpendOnApp, OrderAmountHikeFromlastYear, DaySinceLastOrder.
 
 **update customer_churn
@@ -44,7 +45,7 @@ where OrderCount is null;**
 **delete from customer_churn
 where WarehouseToHome > 100;**
 
-# Dealing with Inconsistencies:
+*Dealing with Inconsistencies**
 
 ➢ Replace occurrences of “Phone” in the 'PreferredLoginDevice' column and “Mobile” in the 'PreferedOrderCat' column with “Mobile Phone” to ensure uniformity.
 
@@ -67,7 +68,7 @@ where PreferredPaymentMode = 'CC';**
 
 # Data Transformation
 
-•	Column Renaming:
+*Column Renaming:**
 
 ➢ Rename the column "PreferedOrderCat" to "PreferredOrderCat".
 
@@ -80,7 +81,7 @@ PreferredOrderCat VARCHAR(50);**
 **alter table customer_churn
 change column HourSpendOnApp HoursSpentOnApp int;**
 
-# Creating New Columns:
+*Creating New Columns**
 
 ➢ Create a new column named ‘ComplaintReceived’ with values "Yes" if the corresponding value in the ‘Complain’ is 1, and "No" otherwise.
 
@@ -99,7 +100,7 @@ add column ChurnStatus VARCHAR(10);**
 set ChurnStatus = case when Churn = 1 then 'Churned' else 'Active'
 end;**
 
-Column Dropping:
+*Column Dropping**
 
 ➢ Drop the columns "Churn" and "Complain" from the table.
 
